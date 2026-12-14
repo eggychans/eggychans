@@ -1,5 +1,6 @@
 ## about me
 - minor
+- american
 - trans feminine guy (don't b weird pls.)
 - mirrored pronouns
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
