@@ -1,14 +1,14 @@
 # _"one day, you will die... and everything you write will be as pointless in death as it was when you were still alive"_
 
-## me!
+## ME!
 - minor
-- american
-- trans fem-presenting guy (don't b weird pls.)
+- names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
+- trans fem-presenting guy (don't b weird pls. i dislike using the term femboy to describe myself for a reason.)
 - mirrored pronouns
+- american, i speak english and im learning japanese, but i'm not fluent yet!
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
 - i am in a lot of fandoms (which are all listed on my strawpage..)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
-- my favorite characters are eggchan (if you cant tell), x bfdi, folly/dreamer regretevator, captain red among us show, 
 
 might add onto this later
 
