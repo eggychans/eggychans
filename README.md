@@ -9,6 +9,7 @@
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
 - i am in a lot of fandoms (which are all listed on my strawpage..)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
+- i am not a fictionkin nor yumeshipper of any characters, however i am a fictionhearted of x from bfdi
 
 ## pt status meanings
 - online: i'm there, you're allowed to interact but i might not feel like talking too much
@@ -22,8 +23,8 @@
 - anyone over 18
 - boundary breakers
 
-anyone else may interact with me but pls respect my friend's boundaries if they are w/ me.
+anyone else may interact with me but pls respect the boundaries of anyone i may be with. (im usually alone though)
 
-i am usually nicee but don't be surprised if i act rude when you purposefully try to be annoying
+i am usually very nice but don't be surprised if i act rude when you purposefully try to be annoying
 
-thats like. it. idont really care about anything else just don't harass me or my friend(s) or be annoying or anything
+thats like. it. idont really care about anything else just don't harass me or be annoying or anything
