@@ -1,4 +1,6 @@
-## about me
+# _"one day, you will die... and everything you write will be as pointless in death as it was when you were still alive"_
+
+## me!
 - minor
 - american
 - trans fem-presenting guy (don't b weird pls.)
@@ -10,7 +12,7 @@
 
 might add onto this later
 
-## pony town dni
+## pony town dni list
 - bigots
 - anyone over 18
 - boundary breakers
