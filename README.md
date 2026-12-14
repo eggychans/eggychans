@@ -4,6 +4,7 @@
 - mirrored pronouns
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
 - i am in a lot of fandoms (which are all listed on my strawpage..)
+- I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
 
 might add onto this later
 
