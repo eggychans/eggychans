@@ -14,7 +14,7 @@
 - online: i'm there, you're allowed to interact but i might not feel like talking too much
 - looking for chat: i'm there and i really want someone to interact
 - looking for rp: i dont use this one you will never see me with this status
-- away: im not at my phone/computer, i will not respond if you interact
+- away: im not at my phone/computer, i will not respond if you interact (if you whisper i'll probably respond but it won't be right away)
 - busy: im afk or semi-afk (usually offtab or doing something but im still there), you can interact but i might not respond. whispering is recommended
 
 ## dni list
