@@ -12,7 +12,7 @@
 
 might add onto this later
 
-## pony town dni list
+## dni list
 - bigots
 - anyone over 18
 - boundary breakers
