@@ -3,13 +3,12 @@
 ## ME!
 - minor
 - names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
-- trans fem-presenting guy (don't b weird pls. i avoid using the term femboy to describe myself for a reason.)
+- trans fem-guy (don't b weird pls.)
 - mirrored pronouns
-- american, i speak english and im learning japanese, but i'm not fluent yet!
+- american, i speak english and im learning japanese, but i'm not fluent!
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
 - i am in a lot of fandoms (which are all listed on my strawpage..)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
-- i am not a fictionkin nor yumeshipper of any characters, however i am a fictionhearted of x from bfdi
 
 ## pt status meanings
 - online: i'm there, you're allowed to interact but i might not feel like talking too much
