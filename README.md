@@ -3,7 +3,7 @@
 ## ME!
 - minor
 - names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
-- trans fem-guy (don't b weird pls.)
+- trans femguy
 - mirrored pronouns
 - american, i speak english adn im learning japanese but im not fluent
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
