@@ -27,3 +27,5 @@ anyone else may interact with me but pls respect the boundaries of anyone i may 
 i am usually very nice but don't be surprised if i act rude when you purposefully try to be annoying
 
 thats like. it. idont really care about anything else just don't harass me or be annoying or anything
+
+###### (idk how to decorate ts im not made for coding)
