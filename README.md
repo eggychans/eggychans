@@ -35,7 +35,7 @@ i will never harass anyone over anything in my iwc section and i will maybe argu
 - don't make sexual jokes about me, it makes me uncomfortable
 - don't call me a femboy even as a joke, i use the term roseboy because i dislike the use of the term femboy.
 - i don't mind c+h, booping, etc but no kiss ty
-- 
+
 i usually try to be very nice but don't be surprised if i act rude or block/hide you when you purposefully try to be annoying
 
 thats like. it. idont really care about anything else just don't harass me or be annoying or anything
