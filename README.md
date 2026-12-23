@@ -3,9 +3,9 @@
 ## ME!
 - minor
 - names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
-- trans femguy
+- transgender roseboy
 - mirrored pronouns
-- american, i speak english adn im learning japanese but im not fluent
+- american, i speak english + im learning japanese but im not fluent
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
 - i am in a lot of fandoms (which are all listed on my strawpage..)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
@@ -17,15 +17,26 @@
 - away: im not at my phone/computer, i will not respond if you interact (if you whisper i'll probably respond but it won't be right away)
 - busy: im afk or semi-afk (usually offtab or doing something but im still there), you can interact but i might not respond. whispering is recommended
 
-## dni list
+## dni
 - bigots
-- anyone over 18
-- boundary breakers
+- predators (duh)
+- ppl who encourage unhealthy behavior
+## iwc
+- boundary breakers (don't bring it up with me, keep it to yourself)
+- darkshippers (don't bring it up with me, keep it to yourself)
+- ppl over 18 (don't try to befriend me)
+- ppl who claim to be the biggest eggchan fan (i know this sounds petty or oversensitive but just don't purposefully bring it up with me, that's all. i won't scream at you or whatever for it, it just annoys me)
 
-anyone else may interact with me but pls respect the boundaries of anyone i may be with. (im usually alone though)
+pls respect the boundaries of anyone i may be with as well. (im usually alone though)
 
-i am usually very nice but don't be surprised if i act rude when you purposefully try to be annoying
+i will never harass anyone over anything in my iwc section and i will maybe argue back if someone who fits into the dni section is annoying me but chances are i will block you or ignore you if you're just trying to get a reaction.
+
+## personal boundaries
+- don't make sexual jokes about me, it makes me uncomfortable
+- don't call me a femboy even as a joke, i use the term roseboy because i dislike the use of the term femboy.
+- i don't mind c+h, booping, etc but no kiss ty
+i usually try to be very nice but don't be surprised if i act rude or block/hide you when you purposefully try to be annoying
 
 thats like. it. idont really care about anything else just don't harass me or be annoying or anything
 
-###### (idk how to decorate ts im not made for coding)
+###### (idk how to decorate ts im not made for coding. i tried my best to make it look nice)
