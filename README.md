@@ -1,7 +1,7 @@
 # _"one day, you will die... and everything you write will be as pointless in death as it was when you were still alive"_
 
 ## ME!
-- MINOR. DO NOT GROOM. (/ref)
+- MINOR. DO NOT GROOM. /ref
 - names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
 - transgender roseboy
 - mirrored pronouns
@@ -20,7 +20,7 @@
 - darkshippers (don't bring it up with me, keep it to yourself)
 - ppl over 18 (don't try to befriend me)
 - ppl who claim to be the biggest/#1 eggchan fan (i know this sounds petty or oversensitive but just don't purposefully bring it up with me, that's all. i won't scream at you or whatever for it, it just annoys me ok pls understand...)
-- fans of helluva, hazbin, tcoaal, tfc, tmirb (p.s i like tmirb myself but i just don't like the fandom.)
+- fans of helluva, hazbin, tcoaal, tfc, other super problematic fandoms
 
 i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me.
 
@@ -28,6 +28,7 @@ i will never harass anyone over anything in my dni list but chances are i will b
 - don't make sexual jokes about me, it makes me uncomfortable
 - don't call me a femboy even as a joke, i use the term roseboy because i dislike the use of the term femboy.
 - i don't mind c+h, booping, whispers, etc but no kiss
+- i am not in a relationship, do not "ship" me and my friend or anyone else. it's weird.
 
 pls respect the boundaries of anyone i may be with as well. (im usually alone though)
 
