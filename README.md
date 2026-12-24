@@ -10,18 +10,11 @@
 - i am in a lot of fandoms (which are all listed on my strawpage..)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
 
-## pt status meanings
-- online: i'm there, you're allowed to interact but i might not feel like talking that much
-- looking for chat: i'm there and i really want someone to interact
-- looking for rp: i dont use this one you will never see me with this status
-- away: im not at my phone/computer, i will not respond if you interact (if you whisper i'll probably respond but it won't be right away)
-- busy: im afk or semi-afk (usually offtab or doing something but im still there), you can interact but i might not respond. whispering is recommended
-
 ## dni
 - bigots
 - predators (duh)
 - ppl who encourage unhealthy behavior
-- radqueers, terfs, transmeds, etc. all you freeks
+- radqueers, terfs, transmeds, etc. all of you freeks
 ## iwc
 - boundary breakers (don't bring it up with me, keep it to yourself)
 - darkshippers (don't bring it up with me, keep it to yourself)
@@ -29,14 +22,14 @@
 - ppl who claim to be the biggest/#1 eggchan fan (i know this sounds petty or oversensitive but just don't purposefully bring it up with me, that's all. i won't scream at you or whatever for it, it just annoys me ok pls understand...)
 - fans of helluva, hazbin, tcoaal, tfc, tmirb (p.s i like tmirb myself but i just don't like the fandom.)
 
-pls respect the boundaries of anyone i may be with as well. (im usually alone though)
-
 i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me.
 
 ## personal boundaries
 - don't make sexual jokes about me, it makes me uncomfortable
 - don't call me a femboy even as a joke, i use the term roseboy because i dislike the use of the term femboy.
 - i don't mind c+h, booping, whispers, etc but no kiss
+
+pls respect the boundaries of anyone i may be with as well. (im usually alone though)
 
 i usually try to be very nice but don't be surprised if i act rude or block/hide you when you purposefully try to be annoying
 
