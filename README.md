@@ -23,9 +23,9 @@
 i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me.
 
 ## personal boundaries
+- i don't mind c+h, boops, sneezes, whispers, etc but no kisses
 - don't make sexual jokes about me, it makes me uncomfortable
 - don't call me a femboy even as a joke, i use the term roseboy because i dislike the use of the term femboy. (no offense to ppl who do identify as femboys, of course)
-- i don't mind c+h, booping, whispers, etc but no kiss
 - i am not in a relationship, and do not "ship" me and my friend or anyone else. it's weird.
 
 pls respect the boundaries of anyone i may be with as well. (im usually alone though)
