@@ -6,7 +6,7 @@
 - transgender roseboy
 - mirrored pronouns
 - american, i speak english + im learning japanese but im not fluent
-- i have diagnosed adhd, and i think i have autism amd social anxiety... be patient, ty
+- i have diagnosed adhd, and i think i have autism amd social anxiety... maybe iwc & be patient with me, ty
 - i am in a lot of fandoms (which are all listed on my strawpage..)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
 
