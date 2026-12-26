@@ -12,7 +12,8 @@
 
 ## dni
 - bigots
-- predators, radqueers, terfs, transmeds, shotas, lolis, profic, etc. all of you freeks
+- trump supporters, ICE supporters, nazis, etc
+- predators, radqueers, terfs, transmeds, shotas, lolis, profic, i think you get it. all of you freeks
 ## iwc
 - boundary breakers (don't bring it up with me, keep it to yourself)
 - darkshippers (don't bring it up with me, keep it to yourself)
