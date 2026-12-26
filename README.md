@@ -19,7 +19,7 @@
 - darkshippers (don't bring it up with me, keep it to yourself)
 - ppl over 18 (don't try to befriend me)
 - ppl who claim to be the biggest/#1 eggchan fan (i know this sounds petty or oversensitive but just don't purposefully bring it up with me, that's all. i won't scream at you or whatever for it, it just annoys me ok pls understand...)
-- fans of helluva, hazbin, tcoaal, tfc, other super problematic fandoms
+- fans of helluva, hazbin, and tfc
 
 i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me.
 
