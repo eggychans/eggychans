@@ -19,7 +19,7 @@
 - ppl who claim to be the biggest/#1 eggchan fan (i know this sounds petty or oversensitive but just don't purposefully bring it up with me, that's all. i won't scream at you or whatever for it, it just annoys me ok pls understand...)
 - fans of helluva, hazbin, and tfc
 
-i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me.
+i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me. block me yourself if you need to.
 
 ## personal boundaries
 - i don't mind c+h, boops, sneezes, whispers, etc but no kisses
