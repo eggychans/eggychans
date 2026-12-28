@@ -1,7 +1,7 @@
 # _"one day, you will die... and everything you write will be as pointless in death as it was when you were still alive"_
 
 ## ME!
-- MINOR. DO NOT GROOM. /ref
+- minor
 - names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
 - transgender roseboy
 - mirrored pronouns
