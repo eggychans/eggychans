@@ -3,19 +3,17 @@
 ## ME!
 - minor
 - names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
-- mirrored pronouns!!!
-- transmasc feminine boy
+- mirrored pronouns!!! transmasc feminine boy
 - american, i speak english + im learning japanese but im not fluent
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient with me, ty
 - im in a lot of fandoms (which are all listed on my strawpage..), but my main one right now is UU
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
 
 ## dni
-- bigots, maga/trump supporters, ICE supporters, nazis, predators, terfs, transmeds, radqueers, profic, anti-recovery, i think you get it. all of you freeks
+bigots, maga/trump supporters, ICE supporters, nazis, predators, terfs, transmeds, radqueers, profic, anti-recovery, i think you get it. all of you freeks
 ## iwc
-- boundary breakers (don't bring it up with me, keep it to yourself)
 - darkshippers (don't bring it up with me, keep it to yourself)
-- ppl over 18 (don't try to befriend me)
+- ppl over 18 (don't try to befriend me, small interactions are ok)
 - ppl who claim to be the biggest/#1 eggchan fan (i am AWARE this sounds petty or oversensitive, just don't purposefully bring it up with me, that's all. i won't scream at you or whatever for it, it just annoys me ok pls understand... block me if you need 2)
 - fans of helluva, hazbin, and tfc
 
