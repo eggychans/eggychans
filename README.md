@@ -11,9 +11,7 @@
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
 
 ## dni
-- bigots
-- trump supporters, ICE supporters, nazis, etc
-- predators, radqueers, terfs, transmeds, shotas, lolis, profic, i think you get it. all of you freeks
+- bigots, trump supporters, ICE supporters, nazis, predators, terfs, transmeds, radqueers, shotas, lolis, profic, anti-recovery, i think you get it. all of you freeks
 ## iwc
 - boundary breakers (don't bring it up with me, keep it to yourself)
 - darkshippers (don't bring it up with me, keep it to yourself)
