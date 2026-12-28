@@ -24,7 +24,8 @@ i will never harass anyone over anything in my dni list but chances are i will b
 ## personal boundaries
 - i don't mind c+h, boops, sneezes, whispers, etc. but no kisses, ty
 - don't make OVERLY sexual/suggestive jokes about me (ESPECIALLY if you're significantly older than me...)
-  ⤷ don't make suggestive jokes relating to me using the label 'feminine boy'. it's weird.
+
+⤷ don't make suggestive jokes relating to me using the label 'feminine boy'. it's weird.
 - i am not in a relationship, and do not "ship" me and my friend or anyone else. i am a stranger. it's weird.
 
 pls respect the boundaries of anyone i may be with as well. (im usually alone though)
