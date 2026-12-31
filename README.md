@@ -1,12 +1,13 @@
 # _"one day, you will die... and everything you write will be as pointless in death as it was when you were still alive"_
 
-## ME!
+## about ME!
 - minor
 - names you can use: name of the pony/cosplay im using, lemon, egg, x, captain, and any other nickname you want as long as it isnt weird/offensive
 - mirrored pronouns!!! transmasc feminine boy
 - american, i speak english + im learning japanese but im not fluent
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient with me, ty
-- im in a lot of fandoms (which are all listed on my strawpage..), but my main one right now is UU
+- im in a lot of fandoms (which are all listed on my strawpage..), but my main one right now is UU (which im still not done watching yet so id prefer no spoilers :) ty)
+- my FAVORITEST characters are eggchan (UU), x (bfdi), folly/dreamer (regretevator), captain red (among us show), static miku (yes from the flavor foley song), charlotte (stomach book)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
 
 ## dni
@@ -14,7 +15,6 @@ bigots, maga/trump supporters, ICE supporters, nazis, predators, terfs, transmed
 ## iwc
 - darkshippers (don't bring it up with me, keep it to yourself)
 - ppl over 18 (don't try to befriend me, small interactions are ok)
-- ppl who claim to be the biggest/#1 eggchan fan (i am AWARE this sounds petty or oversensitive, just don't purposefully bring it up with me, that's all. i won't scream at you or whatever for it, it just annoys me ok pls understand... block me if you need 2)
 - fans of helluva, hazbin, and tfc
 
 i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me. again, block me yourself if you need to.
