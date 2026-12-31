@@ -20,8 +20,8 @@ bigots, maga/trump supporters, ICE supporters, nazis, predators, terfs, transmed
 i will never harass anyone over anything in my dni list but chances are i will block/hide you or ignore you, especially if you're just trying to get a reaction by annoying me. again, block me yourself if you need to.
 
 ## personal boundaries
-- i don't mind c+h, boops, sneezes, whispers, etc. but no kisses, ty
-- don't make OVERLY sexual/suggestive jokes about me (ESPECIALLY if you're significantly older than me...)
+- c+h welcome at any time & heavily encouraged!!! interact with me freely but no kisses, ty
+- don't make OVERLY sexual/suggestive jokes about me/around me (ESPECIALLY if you're significantly older than me...)
 
   ⤷ don't make suggestive jokes relating to the fact i use the label 'feminine boy'. it's weird.
 - i am not in a relationship, and do not "ship" me and my friend or anyone else. i am a stranger. it's weird.
