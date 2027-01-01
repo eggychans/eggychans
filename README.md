@@ -6,7 +6,7 @@
 - mirrored pronouns!!! transmasc feminine boy
 - american, i speak english + im learning japanese but im not fluent
 - i have diagnosed adhd, and i think i have autism amd social anxiety... be patient with me, ty
-- im in a lot of fandoms (which are all listed on my strawpage..), but my main one right now is UU (which im still not done watching yet so id prefer no spoilers :) ty)
+- im in a lot of fandoms (which are all listed on my strawpage..), but my main one right now is UU (which im still not done watching yet so id prefer no spoilers, ty)
 - my FAVORITEST characters are eggchan (UU), x (bfdi), folly/dreamer (regretevator), captain red (among us show), static miku (yes from the flavor foley song), charlotte (stomach book)
 - I LOVE STOMACH BOOK!!!!!!!!!!!!!! so much.
 
@@ -23,8 +23,8 @@ i will never harass anyone over anything in my dni list but chances are i will b
 - c+h welcome at any time & heavily encouraged!!! interact with me freely but no kisses, ty
 - don't make OVERLY sexual/suggestive jokes about me/around me (ESPECIALLY if you're significantly older than me...)
 
-  ⤷ don't make suggestive jokes relating to the fact i use the label 'feminine boy'. it's weird.
-- i am not in a relationship, and do not "ship" me and my friend or anyone else. i am a stranger. it's weird.
+  ⤷ don't make suggestive jokes relating to the fact i use the label 'feminine boy' (or any label for that matter)
+- i am not in a relationship, and do not "ship" me and my friends or anyone else. i am a stranger. it's weird.
 
 pls respect the boundaries of anyone i may be with as well. (im usually alone though)
 
